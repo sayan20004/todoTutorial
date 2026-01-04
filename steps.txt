@@ -1,0 +1,6 @@
+Initialize backend project (npm init).
+	1.	Install dependencies: express, mongoose, dotenv, cors.
+	2.	Create basic Express server. (port)
+	3.	Configure environment variables.
+	4.	Connect MongoDB using Mongoose. (mongo uri)
+	5.	Verify DB connection logs correctly.
